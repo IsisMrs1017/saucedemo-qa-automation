@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env
+
+# Reportes generados
+reports/*.json
+reports/*.html
+reports/screenshots/*.png
+!reports/screenshots/.gitkeep
+reports/html-report/
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Sistema
+.DS_Store
+*.log
+npm-debug.log*
